@@ -1,0 +1,56 @@
+S5 o_proj [3072,16384]      ref k_gemv RW1 NW4 KC4096     141.9 us  230.0 GB/s same
+S5 o_proj [3072,16384]      906 NW4 PF2                   282.9 us  115.4 GB/s same
+S5 o_proj [3072,16384]      906 NW4 PF4                   255.5 us  127.7 GB/s same
+S5 o_proj [3072,16384]      906 NW8 PF2                   184.4 us  177.0 GB/s same
+S5 o_proj [3072,16384]      906 NW8 PF4                   170.7 us  191.2 GB/s same
+S5 o_proj [3072,16384]      906 NW8 PF8                   161.8 us  201.8 GB/s same
+S5 o_proj [3072,16384]      906 NW16 PF4                  151.7 us  215.1 GB/s same
+S5 o_proj [3072,16384]      906 NW16 PF8                  157.9 us  206.7 GB/s same
+S5 o_proj [3072,16384]      906b NW4 PF3                  275.9 us  118.3 GB/s same
+S5 o_proj [3072,16384]      906b NW8 PF2                  162.7 us  200.6 GB/s same
+S5 o_proj [3072,16384]      906b NW8 PF3                  173.3 us  188.3 GB/s same
+S5 o_proj [3072,16384]      906b NW8 PF4                  148.2 us  220.2 GB/s same
+S5 o_proj [3072,16384]      906b NW16 PF3                 132.0 us  247.3 GB/s same
+S5 o_proj [3072,16384]      906b NW4 PF4                  224.8 us  145.2 GB/s same
+S5 lin_gate [16384,3072]    ref k_gemv RW1 NW4 KC4096     134.7 us  242.3 GB/s same
+S5 lin_gate [16384,3072]    906 NW4 PF2                   150.1 us  217.5 GB/s same
+S5 lin_gate [16384,3072]    906 NW4 PF4                   147.4 us  221.4 GB/s same
+S5 lin_gate [16384,3072]    906 NW8 PF2                   141.3 us  231.1 GB/s same
+S5 lin_gate [16384,3072]    906 NW8 PF4                   144.9 us  225.2 GB/s same
+S5 lin_gate [16384,3072]    906 NW8 PF8                   148.3 us  220.1 GB/s same
+S5 lin_gate [16384,3072]    906 NW16 PF4                  145.4 us  224.4 GB/s same
+S5 lin_gate [16384,3072]    906 NW16 PF8                  167.1 us  195.3 GB/s same
+S5 lin_gate [16384,3072]    906b NW4 PF3                  117.1 us  278.7 GB/s same
+S5 lin_gate [16384,3072]    906b NW8 PF2                  125.2 us  260.7 GB/s same
+S5 lin_gate [16384,3072]    906b NW8 PF3                  127.1 us  256.7 GB/s same
+S5 lin_gate [16384,3072]    906b NW8 PF4                  120.9 us  270.0 GB/s same
+S5 lin_gate [16384,3072]    906b NW16 PF3                 122.2 us  267.2 GB/s same
+S5 lin_gate [16384,3072]    906b NW4 PF4                  129.2 us  252.7 GB/s same
+S5 q_b [16384,1024]         ref k_gemv RW1 NW4 KC4096      44.1 us  246.5 GB/s same
+S5 q_b [16384,1024]         906 NW4 PF2                    50.5 us  215.6 GB/s same
+S5 q_b [16384,1024]         906 NW4 PF4                    57.3 us  189.8 GB/s same
+S5 q_b [16384,1024]         906 NW8 PF2                    51.9 us  209.6 GB/s same
+S5 q_b [16384,1024]         906 NW8 PF4                    59.4 us  183.3 GB/s same
+S5 q_b [16384,1024]         906 NW8 PF8                    75.0 us  145.1 GB/s same
+S5 q_b [16384,1024]         906 NW16 PF4                   52.7 us  206.5 GB/s same
+S5 q_b [16384,1024]         906 NW16 PF8                   83.6 us  130.2 GB/s same
+S5 q_b [16384,1024]         906b NW4 PF3                   38.5 us  282.4 GB/s same
+S5 q_b [16384,1024]         906b NW8 PF2                   41.5 us  262.2 GB/s same
+S5 q_b [16384,1024]         906b NW8 PF3                   45.9 us  236.8 GB/s same
+S5 q_b [16384,1024]         906b NW8 PF4                   46.2 us  235.7 GB/s same
+S5 q_b [16384,1024]         906b NW16 PF3                  44.6 us  243.9 GB/s same
+S5 q_b [16384,1024]         906b NW4 PF4                   45.3 us  240.0 GB/s same
+S5 kv_b [28672,512]         ref k_gemv RW1 NW4 KC4096      46.7 us  203.7 GB/s same
+S5 kv_b [28672,512]         906 NW4 PF2                    49.5 us  192.1 GB/s same
+S5 kv_b [28672,512]         906 NW4 PF4                    70.2 us  135.6 GB/s same
+S5 kv_b [28672,512]         906 NW8 PF2                    55.1 us  172.9 GB/s same
+S5 kv_b [28672,512]         906 NW8 PF4                    69.9 us  136.2 GB/s same
+S5 kv_b [28672,512]         906 NW8 PF8                   104.6 us   91.0 GB/s same
+S5 kv_b [28672,512]         906 NW16 PF4                   76.2 us  124.9 GB/s same
+S5 kv_b [28672,512]         906 NW16 PF8                  118.2 us   80.5 GB/s same
+S5 kv_b [28672,512]         906b NW4 PF3                   39.3 us  242.5 GB/s same
+S5 kv_b [28672,512]         906b NW8 PF2                   45.9 us  207.4 GB/s same
+S5 kv_b [28672,512]         906b NW8 PF3                   49.4 us  192.7 GB/s same
+S5 kv_b [28672,512]         906b NW8 PF4                   58.0 us  164.1 GB/s same
+S5 kv_b [28672,512]         906b NW16 PF3                  51.5 us  184.9 GB/s same
+S5 kv_b [28672,512]         906b NW4 PF4                   55.6 us  171.4 GB/s same

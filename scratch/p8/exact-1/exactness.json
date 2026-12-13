@@ -1,0 +1,231 @@
+{
+ "config": "/strata/lab-configs/flashnext-lab.json",
+ "build": "/scratch/build/0579a91a-dirty",
+ "prompts": [],
+ "cmp": [
+  {
+   "case": "short1",
+   "off_vs_off2": {
+    "n_a": 180,
+    "n_b": 209,
+    "same_n": false,
+    "first_diff": 87,
+    "equal": false
+   },
+   "on_vs_on2": {
+    "n_a": 193,
+    "n_b": 193,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "off_vs_on": {
+    "n_a": 180,
+    "n_b": 193,
+    "same_n": false,
+    "first_diff": 37,
+    "equal": false
+   },
+   "on_vs_on2_greedy": {
+    "n_a": 193,
+    "n_b": 193,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "force_miss_vs_off": {
+    "n_a": 180,
+    "n_b": 193,
+    "same_n": false,
+    "first_diff": 47,
+    "equal": false
+   },
+   "sampled_off_vs_off2": {
+    "n_a": 193,
+    "n_b": 211,
+    "same_n": false,
+    "first_diff": 39,
+    "equal": false
+   },
+   "sampled_off_vs_on": {
+    "n_a": 193,
+    "n_b": 210,
+    "same_n": false,
+    "first_diff": 39,
+    "equal": false
+   },
+   "dedup": {
+    "off2": false,
+    "fm": false
+   }
+  },
+  {
+   "case": "short2",
+   "off_vs_off2": {
+    "n_a": 38,
+    "n_b": 38,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "on_vs_on2": {
+    "n_a": 38,
+    "n_b": 38,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "off_vs_on": {
+    "n_a": 38,
+    "n_b": 38,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "on_vs_on2_greedy": {
+    "n_a": 38,
+    "n_b": 38,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "force_miss_vs_off": {
+    "n_a": 38,
+    "n_b": 38,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "sampled_off_vs_off2": {
+    "n_a": 37,
+    "n_b": 37,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "sampled_off_vs_on": {
+    "n_a": 37,
+    "n_b": 35,
+    "same_n": false,
+    "first_diff": 18,
+    "equal": false
+   },
+   "dedup": {
+    "off2": true,
+    "fm": true
+   }
+  },
+  {
+   "case": "short3",
+   "off_vs_off2": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 115,
+    "equal": false
+   },
+   "on_vs_on2": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "off_vs_on": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 43,
+    "equal": false
+   },
+   "on_vs_on2_greedy": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": null,
+    "equal": true
+   },
+   "force_miss_vs_off": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 43,
+    "equal": false
+   },
+   "sampled_off_vs_off2": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 95,
+    "equal": false
+   },
+   "sampled_off_vs_on": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 7,
+    "equal": false
+   },
+   "dedup": {
+    "off2": false,
+    "fm": false
+   }
+  },
+  {
+   "case": "long61k",
+   "off_vs_off2": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 184,
+    "equal": false
+   },
+   "on_vs_on2": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 371,
+    "equal": false
+   },
+   "off_vs_on": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 311,
+    "equal": false
+   },
+   "on_vs_on2_greedy": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 371,
+    "equal": false
+   },
+   "force_miss_vs_off": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 184,
+    "equal": false
+   },
+   "sampled_off_vs_off2": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 139,
+    "equal": false
+   },
+   "sampled_off_vs_on": {
+    "n_a": 512,
+    "n_b": 512,
+    "same_n": true,
+    "first_diff": 127,
+    "equal": false
+   },
+   "dedup": {
+    "off2": false,
+    "fm": false
+   }
+  }
+ ]
+}

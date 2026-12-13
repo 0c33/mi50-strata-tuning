@@ -1,0 +1,8 @@
+base       [decode] 120 tokens in 15.68 s = 7.65 tok/s | host waited 97.83 ms;VRAM-resident (60112 / 97088);
+vcache     [decode] 120 tokens in 11.36 s = 10.56 tok/s | host waited 73.08 ms;VRAM-resident (72890 / 97088);
+pw0        [decode] 120 tokens in 7.64 s = 15.70 tok/s | host waited 47.46 ms;VRAM-resident (85200 / 97088);
+pw0vc      [decode] 120 tokens in 9.35 s = 12.84 tok/s | host waited 61.57 ms;VRAM-resident (82839 / 97088);
+decours    [decode] 120 tokens in 7.36 s = 16.31 tok/s | host waited 45.22 ms;VRAM-resident (85200 / 97088);
+decboth    [decode] 120 tokens in 17.54 s = 6.84 tok/s | host waited 107.44 ms;VRAM-resident (46560 / 97088);
+graph      [decode] 120 tokens in 11.97 s = 10.03 tok/s | host waited 90.71 ms;VRAM-resident (72890 / 97088);
+h10 window done

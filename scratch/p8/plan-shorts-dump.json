@@ -1,0 +1,8 @@
+[
+ {"case": "short1", "arm": "off", "switch": "penalties=0", "max_tokens": 256},
+ {"case": "short1", "arm": "on_fm", "switch": "penalties=1 force_miss=3", "max_tokens": 256},
+ {"case": "short2", "arm": "off", "switch": "penalties=0", "max_tokens": 256},
+ {"case": "short2", "arm": "on_fm", "switch": "penalties=1 force_miss=3", "max_tokens": 256},
+ {"case": "short3", "arm": "off", "switch": "penalties=0", "max_tokens": 256},
+ {"case": "short3", "arm": "on_fm", "switch": "penalties=1 force_miss=3", "max_tokens": 256}
+]

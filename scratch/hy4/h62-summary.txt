@@ -1,0 +1,5 @@
+ref     [decode] 200 tokens in 6.64 s = 30.13 tok/s pf=183.4 ppts | same-as-ref 200/200 | accepted drafts per step 1.897;
+s15     [decode] 200 tokens in 7.48 s = 26.75 tok/s pf=183.3 ppts | same-as-ref 20/200 | accepted drafts per step 1.703;
+s20     [decode] 200 tokens in 7.13 s = 28.05 tok/s pf=183.0 ppts | same-as-ref 43/200 | accepted drafts per step 1.627;
+s30     [decode] 200 tokens in 7.29 s = 27.42 tok/s pf=182.9 ppts | same-as-ref 30/200 | accepted drafts per step 1.571;
+ref2    [decode] 200 tokens in 6.71 s = 29.81 tok/s pf=181.8 ppts | same-as-ref 200/200 | accepted drafts per step 1.897;

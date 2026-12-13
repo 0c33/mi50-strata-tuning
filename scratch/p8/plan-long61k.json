@@ -1,0 +1,6 @@
+[
+ {"case": "long", "arm": "off",  "tokens": 61000, "max_tokens": 512},
+ {"case": "long", "arm": "on",   "tokens": 61000, "max_tokens": 512},
+ {"case": "long", "arm": "off2", "tokens": 61000, "max_tokens": 512},
+ {"case": "long", "arm": "fm",   "tokens": 61000, "force_miss": 3, "max_tokens": 512}
+]

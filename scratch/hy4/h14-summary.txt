@@ -1,0 +1,1 @@
+dfly2      [decode] 120 tokens in 5.23 s = 22.94 tok/s | [spec] backoff state: backoffs 3, probes 3, plain-mode iterations 23, plain after draft (K'=0) 8, P now 32 (last 16);[spec] verify ms by m: m2=63.4 m3=94.6 m4=101.8 m5=106.2 m6=121.4 m7=140.

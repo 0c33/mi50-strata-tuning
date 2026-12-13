@@ -1,0 +1,79 @@
+S5 o_proj [3072,16384] 906 NW4 PF2 280.5 us 116.4 GB/s same
+S5 o_proj [3072,16384] 906 NW4 PF4 252.5 us 129.3 GB/s same
+S5 o_proj [3072,16384] 906 NW8 PF2 181.3 us 180.0 GB/s same
+S5 o_proj [3072,16384] 906 NW8 PF4 154.1 us 211.8 GB/s same
+S5 o_proj [3072,16384] 906 NW8 PF8 174.7 us 186.8 GB/s same
+S5 o_proj [3072,16384] 906 NW16 PF4 165.0 us 197.8 GB/s same
+S5 o_proj [3072,16384] 906 NW16 PF8 146.2 us 223.2 GB/s same
+S5 lin_gate [16384,3072] ref k_gemv RW1 NW4 KC4096 165.4 us 197.3 GB/s same
+S5 lin_gate [16384,3072] 906 NW4 PF2 157.4 us 207.3 GB/s same
+S5 lin_gate [16384,3072] 906 NW4 PF4 147.2 us 221.7 GB/s same
+S5 lin_gate [16384,3072] 906 NW8 PF2 136.3 us 239.4 GB/s same
+S5 lin_gate [16384,3072] 906 NW8 PF4 145.8 us 223.9 GB/s same
+S5 lin_gate [16384,3072] 906 NW8 PF8 155.4 us 210.1 GB/s same
+S5 lin_gate [16384,3072] 906 NW16 PF4 145.1 us 224.9 GB/s same
+S5 lin_gate [16384,3072] 906 NW16 PF8 159.2 us 205.0 GB/s same
+S5 q_b [16384,1024] ref k_gemv RW1 NW4 KC4096 49.1 us 221.5 GB/s same
+S5 q_b [16384,1024] 906 NW4 PF2 46.7 us 232.9 GB/s same
+S5 q_b [16384,1024] 906 NW4 PF4 50.6 us 215.2 GB/s same
+S5 q_b [16384,1024] 906 NW8 PF2 41.6 us 261.5 GB/s same
+S5 q_b [16384,1024] 906 NW8 PF4 52.5 us 207.3 GB/s same
+S5 q_b [16384,1024] 906 NW8 PF8 68.6 us 158.5 GB/s same
+S5 q_b [16384,1024] 906 NW16 PF4 56.5 us 192.6 GB/s same
+S5 q_b [16384,1024] 906 NW16 PF8 84.5 us 128.8 GB/s same
+S5 kv_b [28672,512] ref k_gemv RW1 NW4 KC4096 50.7 us 187.7 GB/s same
+S5 kv_b [28672,512] 906 NW4 PF2 49.1 us 193.8 GB/s same
+S5 kv_b [28672,512] 906 NW4 PF4 66.7 us 142.7 GB/s same
+S5 kv_b [28672,512] 906 NW8 PF2 49.1 us 193.8 GB/s same
+S5 kv_b [28672,512] 906 NW8 PF4 69.8 us 136.5 GB/s same
+S5 kv_b [28672,512] 906 NW8 PF8 101.1 us 94.1 GB/s same
+S5 kv_b [28672,512] 906 NW16 PF4 74.4 us 127.9 GB/s same
+S5 kv_b [28672,512] 906 NW16 PF8 112.5 us 84.6 GB/s same
+S5 q_a [1024,3072] ref k_gemv RW1 NW4 KC4096 19.0 us 107.1 GB/s same
+S5 q_a [1024,3072] 906 NW4 PF2 18.1 us 112.8 GB/s same
+S5 q_a [1024,3072] 906 NW4 PF4 17.6 us 115.9 GB/s same
+S5 q_a [1024,3072] 906 NW8 PF2 17.8 us 114.9 GB/s same
+S5 q_a [1024,3072] 906 NW8 PF4 17.1 us 119.1 GB/s same
+S5 q_a [1024,3072] 906 NW8 PF8 17.6 us 115.9 GB/s same
+S5 q_a [1024,3072] 906 NW16 PF4 18.9 us 108.0 GB/s same
+S5 q_a [1024,3072] 906 NW16 PF8 21.3 us 95.9 GB/s same
+S8 latent [1536,3072] ref k_gemv RW1 NW4 KC4096 18.7 us 258.0 GB/s same
+S8 latent [1536,3072] 906 NW4 PF2 18.6 us 260.2 GB/s same
+S8 latent [1536,3072] 906 NW4 PF4 18.6 us 260.2 GB/s same
+S8 latent [1536,3072] 906 NW8 PF2 18.2 us 264.8 GB/s same
+S8 latent [1536,3072] 906 NW8 PF4 18.6 us 260.2 GB/s same
+S8 latent [1536,3072] 906 NW8 PF8 20.0 us 241.5 GB/s same
+S8 latent [1536,3072] 906 NW16 PF4 18.2 us 264.8 GB/s same
+S8 latent [1536,3072] 906 NW16 PF8 20.5 us 235.8 GB/s same
+S8 latent up [3072,1536] ref k_gemv RW1 NW4 KC4096 19.2 us 251.5 GB/s same
+S8 latent up [3072,1536] 906 NW4 PF2 18.1 us 267.1 GB/s same
+S8 latent up [3072,1536] 906 NW4 PF4 18.2 us 264.8 GB/s same
+S8 latent up [3072,1536] 906 NW8 PF2 17.6 us 274.4 GB/s same
+S8 latent up [3072,1536] 906 NW8 PF4 17.6 us 274.4 GB/s same
+S8 latent up [3072,1536] 906 NW8 PF8 20.8 us 232.2 GB/s same
+S8 latent up [3072,1536] 906 NW16 PF4 19.4 us 249.4 GB/s same
+S8 latent up [3072,1536] 906 NW16 PF8 24.0 us 201.2 GB/s same
+S8 lm_head [120832,3072] ref k_gemv RW1 NW4 KC4096 868.0 us 437.7 GB/s same
+S8 lm_head [120832,3072] 906 NW4 PF2 1242.2 us 305.8 GB/s same
+S8 lm_head [120832,3072] 906 NW4 PF4 1220.2 us 311.3 GB/s same
+S8 lm_head [120832,3072] 906 NW8 PF2 1362.4 us 278.8 GB/s same
+S8 lm_head [120832,3072] 906 NW8 PF4 1218.4 us 311.8 GB/s same
+S8 lm_head [120832,3072] 906 NW8 PF8 1203.8 us 315.6 GB/s same
+S8 lm_head [120832,3072] 906 NW16 PF4 1286.1 us 295.4 GB/s same
+S8 lm_head [120832,3072] 906 NW16 PF8 1176.5 us 322.9 GB/s same
+S4 s4 [3072,1536] ref k_gemv RW1 NW4 KC4096 18.1 us 136.6 GB/s same
+S4 s4 [3072,1536] 906 NW4 PF2 17.3 us 142.9 GB/s same
+S4 s4 [3072,1536] 906 NW4 PF4 17.6 us 140.3 GB/s same
+S4 s4 [3072,1536] 906 NW8 PF2 16.2 us 152.8 GB/s same
+S4 s4 [3072,1536] 906 NW8 PF4 17.0 us 145.6 GB/s same
+S4 s4 [3072,1536] 906 NW8 PF8 17.9 us 137.8 GB/s same
+S4 s4 [3072,1536] 906 NW16 PF4 17.6 us 140.3 GB/s same
+S4 s4 [3072,1536] 906 NW16 PF8 19.4 us 127.6 GB/s same
+S4 s4 [8192,3072] ref k_gemv RW1 NW4 KC4096 50.2 us 262.2 GB/s same
+S4 s4 [8192,3072] 906 NW4 PF2 61.1 us 215.5 GB/s same
+S4 s4 [8192,3072] 906 NW4 PF4 54.2 us 242.9 GB/s same
+S4 s4 [8192,3072] 906 NW8 PF2 65.8 us 200.3 GB/s same
+S4 s4 [8192,3072] 906 NW8 PF4 62.1 us 212.2 GB/s same
+S4 s4 [8192,3072] 906 NW8 PF8 53.8 us 245.0 GB/s same
+S4 s4 [8192,3072] 906 NW16 PF4 63.5 us 207.4 GB/s same
+S4 s4 [8192,3072] 906 NW16 PF8 56.3 us 233.9 GB/s same

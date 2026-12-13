@@ -1,0 +1,5 @@
+The user asks: "Explain in one paragraph why a GPU kernel that reads the same 4 MB weight tile from every compute unit usually runs faster with the data in L2 than with the data re-read from HBM, and name the one case where that stops being true."
+
+Need answer one paragraph. Need be accurate. Let's reason.
+
+GPU memory hierarchy: HBM high latency, limited bandwidth; L2 cache is on-chip, shared across SMs, much lower latency and higher aggregate bandwidth. If every compute unit (SM/CTA) reads same 4 MB weight tile, first read misses to HBM and populates L2; subsequent reads hit L2. This reduces HBM traffic from (#CUs * 4MB) to ~4MB (plus misses), increases effective bandwidth, reduces latency/queueing, improves throughput. Caveats: L2 is finite and shared; if tile exceeds L2 or

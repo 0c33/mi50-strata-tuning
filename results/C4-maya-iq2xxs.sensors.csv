@@ -1,0 +1,7 @@
+t,tag,step,card,power_w,cap_w,sclk_mhz,edge_c,junction_c,mem_c
+1792886702.6,C4-maya-iq2xxs,idle,card0,18,75,857,39,41,40
+1792886702.6,C4-maya-iq2xxs,idle,card1,17,75,857,42,43,42
+1792886703.6,C4-maya-iq2xxs,prime4096_0,card0,17,75,857,40,41,40
+1792886703.6,C4-maya-iq2xxs,prime4096_0,card1,74,75,1699,44,54,43
+1792886704.6,C4-maya-iq2xxs,prime4096_0,card0,17,75,857,39,41,40
+1792886704.6,C4-maya-iq2xxs,prime4096_0,card1,74,75,1699,45,54,44

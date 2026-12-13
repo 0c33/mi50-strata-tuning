@@ -1,0 +1,1 @@
+The tests in this folder fail. Run them with `python -m pytest -q`, find the bug in the code (not in the tests) and fix it so every test passes. Do not edit the test file.

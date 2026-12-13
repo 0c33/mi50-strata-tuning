@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "a-serve-05",
+  "split": 0.5,
+  "ctx": 32768,
+  "slots": 1,
+  "kv": "auto",
+  "info": "INFO engine=strata-inkling-0.1.66 arch=inkling2_loop backend=hip-ep2 model=Inkling-2-Mini-Uncensored-AD-Q4_K.gguf layers=24 visits=48 vocab=200058 chunk=512 batch_slots=1 slot_read=1 kv_dtype=fp16 drafter=none drafting=off images=0 image_pad=200054 parallel=64",
+  "ready": "READY 32768 stop hold holdb",
+  "vram": {
+   "0": [
+    10341,
+    6027
+   ],
+   "1": [
+    7419,
+    8949
+   ]
+  },
+  "log": [
+   "[ink-hip] Dual-GPU EP2 active: GPU0 (AMD Radeon Pro VII, 1509 exp, 6.79 GiB) + GPU1 (AMD Radeon Pro VII, 1563 exp, 7.04 GiB), RAM=0 | split=0.50 p2p=pinned"
+  ]
+ },
+ {
+  "tag": "a-serve-09",
+  "split": 0.9,
+  "ctx": 32768,
+  "slots": 1,
+  "kv": "auto",
+  "info": "INFO engine=strata-inkling-0.1.66 arch=inkling2_loop backend=hip-ep2 model=Inkling-2-Mini-Uncensored-AD-Q4_K.gguf layers=24 visits=48 vocab=200058 chunk=512 batch_slots=1 slot_read=1 kv_dtype=fp16 drafter=none drafting=off images=0 image_pad=200054 parallel=64",
+  "ready": "READY 32768 stop hold holdb",
+  "vram": {
+   "0": [
+    4725,
+    11643
+   ],
+   "1": [
+    13035,
+    3333
+   ]
+  },
+  "log": [
+   "[ink-hip] Dual-GPU EP2 active: GPU0 (AMD Radeon Pro VII, 291 exp, 1.31 GiB) + GPU1 (AMD Radeon Pro VII, 2781 exp, 12.52 GiB), RAM=0 | split=0.90 p2p=pinned"
+  ]
+ }
+]

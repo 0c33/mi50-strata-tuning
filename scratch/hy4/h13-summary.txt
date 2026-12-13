@@ -1,0 +1,8 @@
+base       [prefill] 8030/8030 tokens, 52.82 s, 152.0 tok/s | [decode] 32 tokens in 6.68 s = 4.79 tok/s;
+chunk8k    [prefill] 8030/8030 tokens, 44.22 s, 181.6 tok/s | [decode] 32 tokens in 6.11 s = 5.24 tok/s;
+mla8k      [prefill] 8030/8030 tokens, 53.89 s, 149.0 tok/s | [decode] 32 tokens in 6.51 s = 4.91 tok/s;
+gather0    [prefill] 8030/8030 tokens, 49.27 s, 163.0 tok/s | [decode] 32 tokens in 6.24 s = 5.12 tok/s;
+buf512     [prefill] 8030/8030 tokens, 58.77 s, 136.6 tok/s | [decode] 32 tokens in 6.46 s = 4.95 tok/s;
+zc8k       [prefill] 8030/8030 tokens, 46.84 s, 171.4 tok/s | [decode] 32 tokens in 2.82 s = 11.36 tok/s;
+combo       | 
+prefill window done

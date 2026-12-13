@@ -1,0 +1,5 @@
+{"tag": "A-V3-q2", "task": "t1_bugfix", "pass": 1, "agent_rc": 0, "seconds": 63, "detail": "4 passed in 0.01s"}
+{"tag": "A-V3-q2", "task": "t2_feature", "pass": 1, "agent_rc": 0, "seconds": 88, "detail": "4 passed in 0.01s"}
+{"tag": "A-V3-q2", "task": "t3_rename", "pass": 1, "agent_rc": 0, "seconds": 94, "detail": "3 passed in 0.01s"}
+{"tag": "A-V3-q2", "task": "t4_logreport", "pass": 1, "agent_rc": 0, "seconds": 70, "detail": "10.0.3.19 189|10.0.3.4 187|10.0.0.37 183|5xx 143|"}
+{"tag": "A-V3-q2", "task": "t5_longctx", "pass": 1, "agent_rc": 0, "seconds": 98, "detail": "2 passed in 0.01s"}

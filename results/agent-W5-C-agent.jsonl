@@ -1,0 +1,5 @@
+{"tag": "W5-C-agent", "task": "t1_bugfix", "pass": 1, "agent_rc": 0, "seconds": 81, "detail": "4 passed in 0.01s"}
+{"tag": "W5-C-agent", "task": "t2_feature", "pass": 1, "agent_rc": 0, "seconds": 75, "detail": "4 passed in 0.01s"}
+{"tag": "W5-C-agent", "task": "t3_rename", "pass": 1, "agent_rc": 0, "seconds": 60, "detail": "3 passed in 0.01s"}
+{"tag": "W5-C-agent", "task": "t4_logreport", "pass": 1, "agent_rc": 0, "seconds": 73, "detail": "10.0.3.19 189|10.0.3.4 187|10.0.0.37 183|5xx 143|"}
+{"tag": "W5-C-agent", "task": "t5_longctx", "pass": 1, "agent_rc": 0, "seconds": 116, "detail": "2 passed in 0.01s"}

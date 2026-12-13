@@ -1,0 +1,52 @@
+######## HY4_ATTN906=3
+  [fast  ] causal decode M=1 after 299        NH=32 P=  300 p0=  299 M=   1  max|ref|=1.3476 max_err=7.479e-04 rel_max=5.550e-04 rel_rms=6.756e-04  qscale=4.6  PASS
+  [fast  ] causal chunk M=40 after 260        NH=32 P=  300 p0=  260 M=  40  max|ref|=1.5413 max_err=1.347e-03 rel_max=8.742e-04 rel_rms=7.197e-04  qscale=4.57  PASS
+  [fast  ] causal chunk M=33 at 0             NH=32 P=   33 p0=    0 M=  33  max|ref|=2.9610 max_err=2.509e-03 rel_max=8.475e-04 rel_rms=5.881e-04  qscale=4.58  PASS
+  [fast  ] causal M=8 after 120 (no gate)     NH=32 P=  128 p0=  120 M=   8  max|ref|=2.2915 max_err=2.160e-03 rel_max=9.424e-04 rel_rms=7.199e-04  qscale=4.98  PASS
+  [fast  ] list M=12 k=70 after 300           NH=32 P=  312 p0=  300 M=  12  max|ref|=1.4955 max_err=1.993e-03 rel_max=1.333e-03 rel_rms=7.462e-04  qscale=5.07  PASS
+  [fast  ] list M=3 k=300 (>256 tile)         NH=32 P=  303 p0=  300 M=   3  max|ref|=1.1467 max_err=1.102e-03 rel_max=9.606e-04 rel_rms=8.008e-04  qscale=4.66  PASS
+  [fast  ] window M=16 after 1100 (ring)      NH=64 P= 1116 p0= 1100 M=  16  max|ref|=1.4750 max_err=1.394e-03 rel_max=9.452e-04 rel_rms=7.380e-04  qscale=4.72  PASS
+  [fast  ] window M=1 after 700               NH=64 P=  701 p0=  700 M=   1  max|ref|=1.1769 max_err=1.078e-03 rel_max=9.157e-04 rel_rms=7.294e-04  qscale=4.25  PASS
+  [fast  ] window M=40 at 100 (short)         NH=64 P=  140 p0=  100 M=  40  max|ref|=1.7624 max_err=1.466e-03 rel_max=8.319e-04 rel_rms=6.735e-04  qscale=4.26  PASS
+  [fast  ] real list M=5 k=1000 after 1500    NH=32 P= 1505 p0= 1500 M=   5  max|ref|=0.3260 max_err=4.867e-04 rel_max=1.493e-03 rel_rms=8.178e-04  qscale=19.7  PASS
+  [fast  ] real causal M=24 after 300         NH=32 P=  324 p0=  300 M=  24  max|ref|=0.4410 max_err=5.003e-04 rel_max=1.134e-03 rel_rms=8.827e-04  qscale=17.8  PASS
+  [fast  ] real causal M=1 after 600          NH=32 P=  601 p0=  600 M=   1  max|ref|=0.3001 max_err=1.481e-04 rel_max=4.934e-04 rel_rms=6.791e-04  qscale=16.4  PASS
+  [fast  ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.3985 max_err=5.272e-04 rel_max=1.323e-03 rel_rms=8.589e-04  qscale=18.1  PASS
+  [dec   ] real causal M=1 after 600          NH=32 P=  601 p0=  600 M=   1  max|ref|=0.3110 max_err=3.251e-04 rel_max=1.045e-03 rel_rms=6.790e-04  qscale=18.5  PASS
+  [dec   ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.4821 max_err=4.428e-04 rel_max=9.183e-04 rel_rms=6.743e-04  qscale=18.3  PASS
+  [fast  ] real window M=5 after 1200 (ring)  NH=64 P= 1205 p0= 1200 M=   5  max|ref|=0.1305 max_err=1.320e-04 rel_max=1.012e-03 rel_rms=8.722e-04  qscale=72.5  PASS
+  [fast  ] real window M=16 after 700         NH=64 P=  716 p0=  700 M=  16  max|ref|=0.1398 max_err=1.706e-04 rel_max=1.220e-03 rel_rms=9.452e-04  qscale=76.6  PASS
+  [fast  ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1073 max_err=1.275e-04 rel_max=1.189e-03 rel_rms=9.115e-04  qscale=81  PASS
+  [dec   ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1444 max_err=6.531e-05 rel_max=4.522e-04 rel_rms=6.994e-04  qscale=72  PASS
+  PERF decode swa (window)    NH=64 M=   1 Tk=   512  attend 0.148 ms (0.48 TFLOPs, cache-row GB/s 4.0)  vup 0.207 ms (0.08 TFLOPs)
+  PERF decode list 2048 keys  NH=32 M=   1 Tk= 32768  attend 0.118 ms (1.21 TFLOPs, cache-row GB/s 20.0)  vup 0.149 ms (0.06 TFLOPs)
+  PERF verify M=8 list 2048   NH=32 M=   8 Tk= 32768  attend 0.708 ms (1.61 TFLOPs, cache-row GB/s 3.3)  vup 0.100 ms (0.67 TFLOPs)
+  PERF verify M=5 swa (window) NH=64 M=   5 Tk=  8192  attend 0.157 ms (2.27 TFLOPs, cache-row GB/s 3.8)  vup 0.190 ms (0.44 TFLOPs)
+  PERF verify M=5 list 2048   NH=32 M=   5 Tk= 32768  attend 0.315 ms (2.26 TFLOPs, cache-row GB/s 7.5)  vup 0.140 ms (0.30 TFLOPs)
+ALL PASSED (fails=0)
+######## HY4_ATTN906=2
+  [fast  ] causal decode M=1 after 299        NH=32 P=  300 p0=  299 M=   1  max|ref|=1.3476 max_err=7.479e-04 rel_max=5.550e-04 rel_rms=6.756e-04  qscale=4.6  PASS
+  [fast  ] causal chunk M=40 after 260        NH=32 P=  300 p0=  260 M=  40  max|ref|=1.5413 max_err=1.347e-03 rel_max=8.742e-04 rel_rms=7.197e-04  qscale=4.57  PASS
+  [fast  ] causal chunk M=33 at 0             NH=32 P=   33 p0=    0 M=  33  max|ref|=2.9610 max_err=2.509e-03 rel_max=8.475e-04 rel_rms=5.881e-04  qscale=4.58  PASS
+  [fast  ] causal M=8 after 120 (no gate)     NH=32 P=  128 p0=  120 M=   8  max|ref|=2.2915 max_err=2.160e-03 rel_max=9.424e-04 rel_rms=7.199e-04  qscale=4.98  PASS
+  [fast  ] list M=12 k=70 after 300           NH=32 P=  312 p0=  300 M=  12  max|ref|=1.4955 max_err=1.993e-03 rel_max=1.333e-03 rel_rms=7.462e-04  qscale=5.07  PASS
+  [fast  ] list M=3 k=300 (>256 tile)         NH=32 P=  303 p0=  300 M=   3  max|ref|=1.1467 max_err=1.102e-03 rel_max=9.606e-04 rel_rms=7.999e-04  qscale=4.66  PASS
+  [fast  ] window M=16 after 1100 (ring)      NH=64 P= 1116 p0= 1100 M=  16  max|ref|=1.4750 max_err=1.394e-03 rel_max=9.452e-04 rel_rms=7.380e-04  qscale=4.72  PASS
+  [fast  ] window M=1 after 700               NH=64 P=  701 p0=  700 M=   1  max|ref|=1.1769 max_err=1.078e-03 rel_max=9.157e-04 rel_rms=7.291e-04  qscale=4.25  PASS
+  [fast  ] window M=40 at 100 (short)         NH=64 P=  140 p0=  100 M=  40  max|ref|=1.7624 max_err=1.466e-03 rel_max=8.319e-04 rel_rms=6.735e-04  qscale=4.26  PASS
+  [fast  ] real list M=5 k=1000 after 1500    NH=32 P= 1505 p0= 1500 M=   5  max|ref|=0.3260 max_err=4.867e-04 rel_max=1.493e-03 rel_rms=8.177e-04  qscale=19.7  PASS
+  [fast  ] real causal M=24 after 300         NH=32 P=  324 p0=  300 M=  24  max|ref|=0.4410 max_err=5.003e-04 rel_max=1.134e-03 rel_rms=8.827e-04  qscale=17.8  PASS
+  [fast  ] real causal M=1 after 600          NH=32 P=  601 p0=  600 M=   1  max|ref|=0.3001 max_err=1.481e-04 rel_max=4.934e-04 rel_rms=6.791e-04  qscale=16.4  PASS
+  [fast  ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.3985 max_err=5.272e-04 rel_max=1.323e-03 rel_rms=8.588e-04  qscale=18.1  PASS
+  [dec   ] real causal M=1 after 600          NH=32 P=  601 p0=  600 M=   1  max|ref|=0.3110 max_err=3.251e-04 rel_max=1.045e-03 rel_rms=6.790e-04  qscale=18.5  PASS
+  [dec   ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.4821 max_err=4.428e-04 rel_max=9.183e-04 rel_rms=6.739e-04  qscale=18.3  PASS
+  [fast  ] real window M=5 after 1200 (ring)  NH=64 P= 1205 p0= 1200 M=   5  max|ref|=0.1305 max_err=1.320e-04 rel_max=1.012e-03 rel_rms=8.723e-04  qscale=72.5  PASS
+  [fast  ] real window M=16 after 700         NH=64 P=  716 p0=  700 M=  16  max|ref|=0.1398 max_err=1.706e-04 rel_max=1.220e-03 rel_rms=9.452e-04  qscale=76.6  PASS
+  [fast  ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1073 max_err=1.275e-04 rel_max=1.189e-03 rel_rms=9.118e-04  qscale=81  PASS
+  [dec   ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1444 max_err=6.531e-05 rel_max=4.522e-04 rel_rms=7.001e-04  qscale=72  PASS
+  PERF decode swa (window)    NH=64 M=   1 Tk=   512  attend 0.160 ms (0.44 TFLOPs, cache-row GB/s 3.7)  vup 0.192 ms (0.09 TFLOPs)
+  PERF decode list 2048 keys  NH=32 M=   1 Tk= 32768  attend 0.132 ms (1.08 TFLOPs, cache-row GB/s 17.9)  vup 0.147 ms (0.06 TFLOPs)
+  PERF verify M=8 list 2048   NH=32 M=   8 Tk= 32768  attend 0.622 ms (1.84 TFLOPs, cache-row GB/s 3.8)  vup 0.084 ms (0.79 TFLOPs)
+  PERF verify M=5 swa (window) NH=64 M=   5 Tk=  8192  attend 0.181 ms (1.97 TFLOPs, cache-row GB/s 3.3)  vup 0.176 ms (0.48 TFLOPs)
+  PERF verify M=5 list 2048   NH=32 M=   5 Tk= 32768  attend 0.394 ms (1.81 TFLOPs, cache-row GB/s 6.0)  vup 0.108 ms (0.39 TFLOPs)
+ALL PASSED (fails=0)

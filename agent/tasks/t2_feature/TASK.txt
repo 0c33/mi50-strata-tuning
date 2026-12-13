@@ -1,0 +1,1 @@
+Implement the two missing methods of Inventory that README.md describes, so that `python -m pytest -q` passes. Do not edit the tests.

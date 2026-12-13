@@ -1,0 +1,9 @@
+[
+ {"case": "short1", "arm": "off", "max_tokens": 512},
+ {"case": "short1", "arm": "on",  "max_tokens": 512},
+ {"case": "short1", "arm": "off2","max_tokens": 512},
+ {"case": "short1", "arm": "fm",  "force_miss": 3, "max_tokens": 512},
+ {"case": "short1", "arm": "off", "sampled": true, "seed": 42, "max_tokens": 512},
+ {"case": "short1", "arm": "on",  "sampled": true, "seed": 42, "max_tokens": 512},
+ {"case": "short1", "arm": "off2","sampled": true, "seed": 42, "max_tokens": 512}
+]

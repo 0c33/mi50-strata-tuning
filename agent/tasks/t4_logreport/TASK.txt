@@ -1,0 +1,4 @@
+access.log is a web server log (common log format: ip, -, -, [time], "request", status, bytes). Write report.py so
+that `python report.py access.log` prints exactly four lines: the three IP addresses with the most requests, most
+first, each as "<ip> <count>" (ties broken by the IP string, ascending), then "5xx <n>" where n is the number of
+responses with a 5xx status. Nothing else on stdout. Run it to check the output before you finish.

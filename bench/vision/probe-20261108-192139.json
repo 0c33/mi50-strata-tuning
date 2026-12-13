@@ -1,0 +1,81 @@
+[
+ {
+  "label": "shapes (cold encode)",
+  "api": "openai",
+  "image": "shapes.png",
+  "seconds": 8.16,
+  "usage": {
+   "prompt_tokens": 509,
+   "completion_tokens": 37,
+   "total_tokens": 546,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "answer": "The shapes in this image are:\n- A red circle\n- A blue square\n- A green triangle\n\nThe text that appears is: \"STRATA 42\"",
+  "checks": {
+   "red[^.\\n]{0,40}circle|circle[^.\\n]{0,40}red": true,
+   "blue[^.\\n]{0,40}square|square[^.\\n]{0,40}blue": true,
+   "green[^.\\n]{0,40}triangle|triangle[^.\\n]{0,40}green": true,
+   "STRATA\\s*42": true
+  }
+ },
+ {
+  "label": "shapes again (cached encode)",
+  "api": "openai",
+  "image": "shapes.png",
+  "seconds": 2.02,
+  "usage": {
+   "prompt_tokens": 509,
+   "completion_tokens": 36,
+   "total_tokens": 545,
+   "prompt_tokens_details": {
+    "cached_tokens": 502
+   }
+  },
+  "answer": "The shapes in the image are:\n- A red circle\n- A blue square\n- A green triangle\n\nThe text that appears is:\nSTRATA 42",
+  "checks": {
+   "red[^.\\n]{0,40}circle|circle[^.\\n]{0,40}red": true,
+   "blue[^.\\n]{0,40}square|square[^.\\n]{0,40}blue": true,
+   "green[^.\\n]{0,40}triangle|triangle[^.\\n]{0,40}green": true,
+   "STRATA\\s*42": true
+  }
+ },
+ {
+  "label": "code screenshot",
+  "api": "anthropic",
+  "image": "code.png",
+  "seconds": 9.59,
+  "usage": {
+   "input_tokens": 1,
+   "output_tokens": 95,
+   "cache_creation_input_tokens": 381,
+   "cache_read_input_tokens": 0
+  },
+  "answer": "Here is the code transcribed exactly from the screenshot:\n\n```python\ndef parse_port(value: str) -> int:\n    port = int(value)\n    if port < 1024:\n        raise ValueError(\"port 8000 required\")\n    return port\n```\n\n- The **error message** mentions port number **8000**.\n- The **comparison** is against the number **1024**.",
+  "checks": {
+   "parse_port": true,
+   "ValueError": true,
+   "8000": true,
+   "1024": true
+  }
+ },
+ {
+  "label": "text-only control",
+  "api": "openai",
+  "image": null,
+  "seconds": 1.03,
+  "usage": {
+   "prompt_tokens": 28,
+   "completion_tokens": 4,
+   "total_tokens": 32,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "answer": "391",
+  "checks": {
+   "\\b391\\b": true
+  }
+ }
+]

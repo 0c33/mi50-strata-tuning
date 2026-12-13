@@ -1,0 +1,9 @@
+base       [decode] 120 tokens in 5.73 s = 20.95 tok/s | host waited 40.62 ms; | 
+dfly2      [decode] 120 tokens in 5.10 s = 23.53 tok/s |  | [spec] backoff state: backoffs 3, probes 3, plain-mode iterations 21, plain after draft (K'=0) 8, P now 32 (last 16);[spec] verify ms by m: m2=62.3 m3=93.1 m4=100.4 m5=10
+fixed      [decode] 120 tokens in 6.86 s = 17.50 tok/s |  | [spec] backoff state: backoffs 0, probes 1, plain-mode iterations 2, plain after draft (K'=0) 0, P now 8 (last 8);[spec] verify ms by m: m2=0.0 m3=0.0 m4=0.0 m5=0.0 m6=0.
+full       [decode] 120 tokens in 7.33 s = 16.38 tok/s |  | [spec] backoff state: backoffs 0, probes 1, plain-mode iterations 2, plain after draft (K'=0) 0, P now 8 (last 8);[spec] verify ms by m: m2=0.0 m3=0.0 m4=0.0 m5=0.0 m6=0.
+cut02      [decode] 120 tokens in 6.57 s = 18.25 tok/s |  | [spec] backoff state: backoffs 0, probes 1, plain-mode iterations 2, plain after draft (K'=0) 0, P now 8 (last 8);[spec] verify ms by m: m2=69.7 m3=102.0 m4=124.0 m5=121.
+early0     [decode] 120 tokens in 5.81 s = 20.65 tok/s |  | [spec] backoff state: backoffs 2, probes 2, plain-mode iterations 17, plain after draft (K'=0) 2, P now 32 (last 16);[spec] verify ms by m: m2=70.5 m3=99.0 m4=112.7 m5=11
+cpuram     [decode] 120 tokens in 6.73 s = 17.84 tok/s | host waited 48.36 ms; | 
+cdfly      [decode] 120 tokens in 7.41 s = 16.19 tok/s |  | [spec] backoff state: backoffs 0, probes 1, plain-mode iterations 2, plain after draft (K'=0) 0, P now 8 (last 8);[spec] verify ms by m: m2=0.0 m3=0.0 m4=0.0 m5=0.0 m6=0.
+h12 window done

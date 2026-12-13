@@ -1,0 +1,2 @@
+a1      [decode] 200 tokens in 8.75 s = 22.85 tok/s pf=181.5 ppts | same-as-a1 200/200 | accepted drafts per step 1.985;
+a3      [decode] 200 tokens in 7.50 s = 26.67 tok/s pf=170.4 ppts | same-as-a1 34/200 | accepted drafts per step 2.414;

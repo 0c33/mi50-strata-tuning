@@ -1,0 +1,5 @@
+  [simple] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.4342 max_err=2.634e-04 rel_max=6.067e-04 rel_rms=6.892e-04  qscale=16.7  PASS
+  [fast  ] real list M=5 k=1000 after 1500    NH=32 P= 1505 p0= 1500 M=   5  max|ref|=0.3188 max_err=1.339e-03 rel_max=4.199e-03 rel_rms=1.112e-03  qscale=18.2  FAIL
+  [fast  ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.3577 max_err=5.530e-04 rel_max=1.546e-03 rel_rms=8.767e-04  qscale=16  PASS
+  [dec   ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.3834 max_err=2.470e-04 rel_max=6.442e-04 rel_rms=6.178e-04  qscale=17.2  PASS
+SOME TESTS FAILED (fails=1)

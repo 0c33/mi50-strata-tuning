@@ -1,0 +1,5 @@
+{"tag": "U-C-0212agent-20261108-1808", "task": "t1_bugfix", "pass": 1, "agent_rc": 0, "seconds": 142, "detail": "4 passed in 0.01s"}
+{"tag": "U-C-0212agent-20261108-1808", "task": "t2_feature", "pass": 1, "agent_rc": 0, "seconds": 58, "detail": "4 passed in 0.01s"}
+{"tag": "U-C-0212agent-20261108-1808", "task": "t3_rename", "pass": 1, "agent_rc": 0, "seconds": 65, "detail": "3 passed in 0.01s"}
+{"tag": "U-C-0212agent-20261108-1808", "task": "t4_logreport", "pass": 1, "agent_rc": 0, "seconds": 46, "detail": "10.0.3.19 189|10.0.3.4 187|10.0.0.37 183|5xx 143|"}
+{"tag": "U-C-0212agent-20261108-1808", "task": "t5_longctx", "pass": 1, "agent_rc": 0, "seconds": 110, "detail": "2 passed in 0.01s"}

@@ -1,0 +1,1 @@
+Rename the function get_usr in app/db.py to get_user everywhere in this project (definition and every use), with no alias left behind, so that `python -m pytest -q` passes. Do not edit the tests.

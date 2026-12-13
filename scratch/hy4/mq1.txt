@@ -1,0 +1,66 @@
+######## HY4_ATTN906=2
+  [simple] list M=12 k=70 after 300           NH=32 P=  312 p0=  300 M=  12  max|ref|=1.9095 max_err=1.699e-03 rel_max=8.896e-04 rel_rms=6.158e-04  qscale=4.58  PASS
+  [simple] list M=3 k=300 (>256 tile)         NH=32 P=  303 p0=  300 M=   3  max|ref|=1.3134 max_err=9.335e-04 rel_max=7.107e-04 rel_rms=6.453e-04  qscale=4.11  PASS
+  [simple] window M=16 after 1100 (ring)      NH=64 P= 1116 p0= 1100 M=  16  max|ref|=1.9235 max_err=1.015e-03 rel_max=5.275e-04 rel_rms=6.432e-04  qscale=4.53  PASS
+  [simple] window M=1 after 700               NH=64 P=  701 p0=  700 M=   1  max|ref|=0.9945 max_err=5.448e-04 rel_max=5.478e-04 rel_rms=6.175e-04  qscale=4.56  PASS
+  [simple] window M=40 at 100 (short)         NH=64 P=  140 p0=  100 M=  40  max|ref|=1.7107 max_err=1.207e-03 rel_max=7.056e-04 rel_rms=6.233e-04  qscale=4.62  PASS
+  [fast  ] list M=12 k=70 after 300           NH=32 P=  312 p0=  300 M=  12  max|ref|=1.4955 max_err=1.993e-03 rel_max=1.333e-03 rel_rms=7.462e-04  qscale=5.07  PASS
+  [fast  ] list M=3 k=300 (>256 tile)         NH=32 P=  303 p0=  300 M=   3  max|ref|=1.1467 max_err=1.102e-03 rel_max=9.606e-04 rel_rms=7.999e-04  qscale=4.66  PASS
+  [fast  ] window M=16 after 1100 (ring)      NH=64 P= 1116 p0= 1100 M=  16  max|ref|=1.4750 max_err=1.394e-03 rel_max=9.452e-04 rel_rms=7.380e-04  qscale=4.72  PASS
+  [fast  ] window M=1 after 700               NH=64 P=  701 p0=  700 M=   1  max|ref|=1.1769 max_err=1.078e-03 rel_max=9.157e-04 rel_rms=7.291e-04  qscale=4.25  PASS
+  [fast  ] window M=40 at 100 (short)         NH=64 P=  140 p0=  100 M=  40  max|ref|=1.7624 max_err=1.466e-03 rel_max=8.319e-04 rel_rms=6.735e-04  qscale=4.26  PASS
+  [simple] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.4393 max_err=3.688e-04 rel_max=8.395e-04 rel_rms=7.818e-04  qscale=20.9  PASS
+  [fast  ] real list M=5 k=1000 after 1500    NH=32 P= 1505 p0= 1500 M=   5  max|ref|=0.3260 max_err=4.867e-04 rel_max=1.493e-03 rel_rms=8.177e-04  qscale=19.7  PASS
+  [fast  ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.3985 max_err=5.272e-04 rel_max=1.323e-03 rel_rms=8.588e-04  qscale=18.1  PASS
+  [dec   ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.4821 max_err=4.428e-04 rel_max=9.183e-04 rel_rms=6.739e-04  qscale=18.3  PASS
+  [simple] real window M=16 after 700         NH=64 P=  716 p0=  700 M=  16  max|ref|=0.1502 max_err=1.531e-04 rel_max=1.020e-03 rel_rms=8.233e-04  qscale=70.2  PASS
+  [simple] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.0828 max_err=6.612e-05 rel_max=7.985e-04 rel_rms=7.836e-04  qscale=73.3  PASS
+  [fast  ] real window M=5 after 1200 (ring)  NH=64 P= 1205 p0= 1200 M=   5  max|ref|=0.1305 max_err=1.320e-04 rel_max=1.012e-03 rel_rms=8.723e-04  qscale=72.5  PASS
+  [fast  ] real window M=16 after 700         NH=64 P=  716 p0=  700 M=  16  max|ref|=0.1398 max_err=1.706e-04 rel_max=1.220e-03 rel_rms=9.452e-04  qscale=76.6  PASS
+  [fast  ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1073 max_err=1.275e-04 rel_max=1.189e-03 rel_rms=9.118e-04  qscale=81  PASS
+  [dec   ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1444 max_err=6.531e-05 rel_max=4.522e-04 rel_rms=7.001e-04  qscale=72  PASS
+  PERF decode swa (window)    NH=64 M=   1 Tk=   512  attend 0.160 ms (0.45 TFLOPs, cache-row GB/s 3.7)  vup 0.192 ms (0.09 TFLOPs)
+  PERF decode swa (window)    NH=64 M=   1 Tk=  8192  attend 0.159 ms (0.45 TFLOPs, cache-row GB/s 3.7)  vup 0.200 ms (0.08 TFLOPs)
+  PERF verify M=8 sparse      NH=32 M=   8 Tk=  8192  attend 1.968 ms (2.32 TFLOPs, cache-row GB/s 4.8)  vup 0.086 ms (0.78 TFLOPs)
+  PERF decode list 2048 keys  NH=32 M=   1 Tk= 32768  attend 0.132 ms (1.08 TFLOPs, cache-row GB/s 17.9)  vup 0.150 ms (0.06 TFLOPs)
+  PERF decode list 2048 @128K NH=32 M=   1 Tk=131072  attend 0.133 ms (1.07 TFLOPs, cache-row GB/s 17.7)  vup 0.149 ms (0.06 TFLOPs)
+  PERF verify M=8 list 2048   NH=32 M=   8 Tk= 32768  attend 0.624 ms (1.83 TFLOPs, cache-row GB/s 3.8)  vup 0.086 ms (0.78 TFLOPs)
+  PERF verify M=5 swa (window) NH=64 M=   5 Tk=  8192  attend 0.181 ms (1.97 TFLOPs, cache-row GB/s 3.3)  vup 0.182 ms (0.46 TFLOPs)
+  PERF verify M=5 list 2048   NH=32 M=   5 Tk= 32768  attend 0.399 ms (1.79 TFLOPs, cache-row GB/s 5.9)  vup 0.105 ms (0.40 TFLOPs)
+  PERF prefill swa window     NH=64 M=2048 Tk=  2048  attend 46.081 ms (3.17 TFLOPs, cache-row GB/s 0.0)  vup 11.893 ms (2.89 TFLOPs)
+  PERF prefill swa window     NH=64 M=2048 Tk=  8192  attend 52.368 ms (2.79 TFLOPs, cache-row GB/s 0.0)  vup 12.665 ms (2.71 TFLOPs)
+  PERF check prefill window   NH=64 M= 300 Tk=  2000  attend 6.614 ms (3.23 TFLOPs, cache-row GB/s 0.1)  vup 1.868 ms (2.69 TFLOPs)
+ALL PASSED (fails=0)
+######## HY4_ATTN906=1
+  [simple] list M=12 k=70 after 300           NH=32 P=  312 p0=  300 M=  12  max|ref|=1.9095 max_err=1.699e-03 rel_max=8.896e-04 rel_rms=6.158e-04  qscale=4.58  PASS
+  [simple] list M=3 k=300 (>256 tile)         NH=32 P=  303 p0=  300 M=   3  max|ref|=1.3134 max_err=9.335e-04 rel_max=7.107e-04 rel_rms=6.453e-04  qscale=4.11  PASS
+  [simple] window M=16 after 1100 (ring)      NH=64 P= 1116 p0= 1100 M=  16  max|ref|=1.9235 max_err=1.015e-03 rel_max=5.275e-04 rel_rms=6.432e-04  qscale=4.53  PASS
+  [simple] window M=1 after 700               NH=64 P=  701 p0=  700 M=   1  max|ref|=0.9945 max_err=5.448e-04 rel_max=5.478e-04 rel_rms=6.175e-04  qscale=4.56  PASS
+  [simple] window M=40 at 100 (short)         NH=64 P=  140 p0=  100 M=  40  max|ref|=1.7107 max_err=1.207e-03 rel_max=7.056e-04 rel_rms=6.233e-04  qscale=4.62  PASS
+  [fast  ] list M=12 k=70 after 300           NH=32 P=  312 p0=  300 M=  12  max|ref|=1.4955 max_err=1.993e-03 rel_max=1.333e-03 rel_rms=7.462e-04  qscale=5.07  PASS
+  [fast  ] list M=3 k=300 (>256 tile)         NH=32 P=  303 p0=  300 M=   3  max|ref|=1.1467 max_err=1.102e-03 rel_max=9.606e-04 rel_rms=7.997e-04  qscale=4.66  PASS
+  [fast  ] window M=16 after 1100 (ring)      NH=64 P= 1116 p0= 1100 M=  16  max|ref|=1.4750 max_err=1.394e-03 rel_max=9.452e-04 rel_rms=7.380e-04  qscale=4.72  PASS
+  [fast  ] window M=1 after 700               NH=64 P=  701 p0=  700 M=   1  max|ref|=1.1769 max_err=1.078e-03 rel_max=9.157e-04 rel_rms=7.284e-04  qscale=4.25  PASS
+  [fast  ] window M=40 at 100 (short)         NH=64 P=  140 p0=  100 M=  40  max|ref|=1.7624 max_err=1.466e-03 rel_max=8.319e-04 rel_rms=6.735e-04  qscale=4.26  PASS
+  [simple] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.4393 max_err=3.688e-04 rel_max=8.395e-04 rel_rms=7.818e-04  qscale=20.9  PASS
+  [fast  ] real list M=5 k=1000 after 1500    NH=32 P= 1505 p0= 1500 M=   5  max|ref|=0.3260 max_err=4.867e-04 rel_max=1.493e-03 rel_rms=8.187e-04  qscale=19.7  PASS
+  [fast  ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.3985 max_err=4.864e-04 rel_max=1.221e-03 rel_rms=8.586e-04  qscale=18.1  PASS
+  [dec   ] real list M=6 k=200 after 500      NH=32 P=  506 p0=  500 M=   6  max|ref|=0.4821 max_err=3.207e-04 rel_max=6.652e-04 rel_rms=6.710e-04  qscale=18.3  PASS
+  [simple] real window M=16 after 700         NH=64 P=  716 p0=  700 M=  16  max|ref|=0.1502 max_err=1.531e-04 rel_max=1.020e-03 rel_rms=8.233e-04  qscale=70.2  PASS
+  [simple] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.0828 max_err=6.612e-05 rel_max=7.985e-04 rel_rms=7.836e-04  qscale=73.3  PASS
+  [fast  ] real window M=5 after 1200 (ring)  NH=64 P= 1205 p0= 1200 M=   5  max|ref|=0.1305 max_err=1.320e-04 rel_max=1.012e-03 rel_rms=8.717e-04  qscale=72.5  PASS
+  [fast  ] real window M=16 after 700         NH=64 P=  716 p0=  700 M=  16  max|ref|=0.1398 max_err=1.706e-04 rel_max=1.220e-03 rel_rms=9.452e-04  qscale=76.6  PASS
+  [fast  ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1073 max_err=1.275e-04 rel_max=1.189e-03 rel_rms=9.115e-04  qscale=81  PASS
+  [dec   ] real window M=1 after 900          NH=64 P=  901 p0=  900 M=   1  max|ref|=0.1444 max_err=6.531e-05 rel_max=4.522e-04 rel_rms=7.001e-04  qscale=72  PASS
+  PERF decode swa (window)    NH=64 M=   1 Tk=   512  attend 0.164 ms (0.43 TFLOPs, cache-row GB/s 3.6)  vup 0.203 ms (0.08 TFLOPs)
+  PERF decode swa (window)    NH=64 M=   1 Tk=  8192  attend 0.164 ms (0.43 TFLOPs, cache-row GB/s 3.6)  vup 0.203 ms (0.08 TFLOPs)
+  PERF verify M=8 sparse      NH=32 M=   8 Tk=  8192  attend 1.969 ms (2.32 TFLOPs, cache-row GB/s 4.8)  vup 0.084 ms (0.79 TFLOPs)
+  PERF decode list 2048 keys  NH=32 M=   1 Tk= 32768  attend 0.261 ms (0.55 TFLOPs, cache-row GB/s 9.1)  vup 0.148 ms (0.06 TFLOPs)
+  PERF decode list 2048 @128K NH=32 M=   1 Tk=131072  attend 0.262 ms (0.54 TFLOPs, cache-row GB/s 9.0)  vup 0.148 ms (0.06 TFLOPs)
+  PERF verify M=8 list 2048   NH=32 M=   8 Tk= 32768  attend 0.756 ms (1.51 TFLOPs, cache-row GB/s 3.1)  vup 0.085 ms (0.79 TFLOPs)
+  PERF verify M=5 swa (window) NH=64 M=   5 Tk=  8192  attend 0.400 ms (0.89 TFLOPs, cache-row GB/s 1.5)  vup 0.150 ms (0.56 TFLOPs)
+  PERF verify M=5 list 2048   NH=32 M=   5 Tk= 32768  attend 0.591 ms (1.21 TFLOPs, cache-row GB/s 4.0)  vup 0.084 ms (0.50 TFLOPs)
+  PERF prefill swa window     NH=64 M=2048 Tk=  2048  attend 45.496 ms (3.21 TFLOPs, cache-row GB/s 0.0)  vup 12.326 ms (2.79 TFLOPs)
+  PERF prefill swa window     NH=64 M=2048 Tk=  8192  attend 52.135 ms (2.80 TFLOPs, cache-row GB/s 0.0)  vup 12.566 ms (2.73 TFLOPs)
+  PERF check prefill window   NH=64 M= 300 Tk=  2000  attend 6.717 ms (3.18 TFLOPs, cache-row GB/s 0.1)  vup 1.901 ms (2.65 TFLOPs)
+ALL PASSED (fails=0)
