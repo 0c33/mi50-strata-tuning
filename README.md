@@ -13,6 +13,7 @@ from a run logged here.
 | `agent/` | The coding-agent benchmark: opencode in Docker against the local server, five tasks (bug fix, feature, rename, log report, long context). |
 | `serve/` | Serve, pack and download scripts for Strata, Avalon, Maya, Xolotl DeepSeek and Qwen3.6. |
 | `scratch/` | Later lab work: `hy4/` (Hy4-Flash windows, PMC profiles, run outputs), `p5b`-`p8` (Flash Next prefill/decode passes), `ppl/` (perplexity gates), `tools/` (MTP calibration, expert/ISA tools), Inkling serve/tokenizer checks, `nvme_bench.cpp`. |
+| `flashnext-expert-kernels/` | Dec 2026: decode-time expert kernels of Flash Next on gfx906 (1.8-2.0 ms of each decode window): handoff, plan, a parity/timing test for all five expert formats, the production kernel with a one-block-ahead gate/up load, and the wave64 kernel with its two bugs fixed. |
 | `inkling/` | Inkling-2-Mini production package notes and serve scripts. |
 | `docs/` | `REPORT.md` (October Strata report) and the DeepSeek-V4.1 handoff. |
 | `notes/` | Research notes (Flash Next speed, prefill ideas), the December performance plan, reports. |
